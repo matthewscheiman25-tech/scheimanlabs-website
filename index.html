@@ -208,6 +208,19 @@
       .dark-band { background: var(--dark-panel); color: var(--on-dark); }
       .dark-band .sec-head p { color: var(--on-dark-muted); }
 
+      /* Own your cards — unmissable band */
+      .own-band { background: var(--dark-panel); color: var(--on-dark); text-align: center; border-block: 4px solid var(--gold); }
+      .own-band .cond { color: var(--gold-bright); font-weight: 700; font-size: 1.02rem; }
+      .own-band h2 { font-size: clamp(2.4rem, 6.5vw, 4rem); font-weight: 900; line-height: 1.05; }
+      .own-band h2 span { color: var(--gold-bright); }
+      .own-lede { color: var(--on-dark); font-size: clamp(1.25rem, 3vw, 1.6rem); font-weight: 700; max-width: 46rem; margin: 1rem auto 0; }
+      .own-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2.2rem; text-align: left; }
+      .own-point { border: 2px solid var(--gold); border-radius: 10px; padding: 1.4rem 1.3rem; background: var(--dark-panel-2); }
+      .own-point h3 { font-size: 1.25rem; color: var(--gold-bright); margin-bottom: 0.5rem; }
+      .own-point p { margin: 0; color: var(--on-dark-muted); font-size: 1.05rem; }
+      .own-repeat { border: 2px solid var(--gold); border-radius: 10px; padding: 1.1rem 1.2rem; font-weight: 700; color: var(--on-dark) !important; font-size: 1.1rem; }
+      @media (max-width: 720px) { .own-points { grid-template-columns: 1fr; } }
+
       /* Steps */
       .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
       .step {
@@ -590,6 +603,29 @@
           </div>
       </section>
 
+      <!-- OWN YOUR CARDS -->
+      <section id="own" class="own-band">
+        <div class="wrap">
+          <p class="cond">Your cards. Your collection.</p>
+          <h2>Every card is <span>one of a kind.</span></h2>
+          <p class="own-lede">Every ELARVIS card has its own serial number printed on it. No two cards ever have the same serial number. When you pull a card, that copy is yours — and there is never another one like it.</p>
+          <div class="own-points">
+            <div class="own-point">
+              <h3>One serial. One copy.</h3>
+              <p>Every card carries its own serial number. No two cards ever share one.</p>
+            </div>
+            <div class="own-point">
+              <h3>You own it.</h3>
+              <p>Your cards are yours. Keep them in your vault, trade them, sell them, or melt them — they belong to you.</p>
+            </div>
+            <div class="own-point">
+              <h3>Printing stops every quarter.</h3>
+              <p>Once a quarter's print run is done, those cards are never printed again.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- FACTIONS -->
       <section id="factions" class="band">
         <div class="wrap">
@@ -907,6 +943,7 @@
             </a>
             <a class="btn btn-ghost" href="mailto:matthewscheiman25@gmail.com">Email the studio</a>
           </div>
+          <p class="own-repeat">Every card has its own serial number. No two are ever alike. The cards are yours — and printing stops every quarter, so once a run is done, those cards are never printed again.</p>
           <p style="font-size:0.98rem;">Questions about the game, a trade gone wrong, or a bug to report — email <a href="mailto:matthewscheiman25@gmail.com" style="color:var(--gold-bright); font-weight:600;">matthewscheiman25@gmail.com</a> and it goes straight to the developer.</p>
         </div>
       </section>

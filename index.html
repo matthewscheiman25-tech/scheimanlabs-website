@@ -465,6 +465,9 @@
       .swipe-slide figcaption { text-align: center; color: var(--muted); font-size: .95rem; margin-top: .6rem; }
       .shot { width: min(680px, 88vw); }
       .shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); box-shadow: var(--shadow); }
+      .game-video { width: min(880px, 92vw); margin: 0 0 1.4rem; }
+      .game-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; box-shadow: var(--shadow); outline: 1px solid var(--gold); }
+      .game-video figcaption { text-align: center; color: var(--muted); font-size: .95rem; margin-top: .6rem; }
       .swipe-nav { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: .4rem; }
       .swipe-nav button { font-family: inherit; font-size: 1.4rem; line-height: 1; width: 3rem; height: 3rem; border-radius: 50%; border: 1px solid var(--gold); background: var(--surface); color: var(--gold); cursor: pointer; }
       .swipe-nav button:hover { background: var(--gold-bright); color: #fff; }
@@ -584,8 +587,12 @@
           <div class="gallery" id="gameGallery">
             <div class="gallery-head">
               <h3>See the game</h3>
-              <p>Swipe through the real game — the home screen, the deck builder, and cards laid out in the lanes.</p>
+              <p>Watch a real battle first, then swipe through the pictures — the home screen, the deck builder, and cards laid out in the lanes.</p>
             </div>
+            <figure class="game-video">
+              <iframe src="https://www.youtube.com/embed/ZCz558PSr3M" title="ELARVIS gameplay — a real battle, start to finish" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <figcaption>Watch the game — a real battle, start to finish.</figcaption>
+            </figure>
             <div class="swipe-track" id="gameTrack" tabindex="0" aria-label="Gameplay pictures">
               <div class="swipe-slide shot"><figure><img src="images/gameplay/shot1.jpg" alt="ELARVIS home screen with the Play button and menu" loading="eager" decoding="async"><figcaption>Home screen — hit Play and you’re in.</figcaption></figure></div>
               <div class="swipe-slide shot"><figure><img src="images/gameplay/shot2.jpg" alt="Choose your path screen with two choices, go to war or retreat" loading="lazy" decoding="async"><figcaption>Pick your path — go to war, or retreat.</figcaption></figure></div>

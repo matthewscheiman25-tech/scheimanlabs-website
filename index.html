@@ -769,6 +769,20 @@
 
 
 
+
+          <div class="gallery" id="utilityGallery">
+            <div class="gallery-head">
+              <h3>Every utility</h3>
+              <p>All 18 utility cards. Swipe through them and see what each one does — its name, its level, and its numbers for one round.</p>
+            </div>
+            <div class="swipe-track" id="utilityTrack" tabindex="0" aria-label="All 18 utility cards"></div>
+            <div class="swipe-nav">
+              <button type="button" data-target="utilityTrack" data-dir="-1" aria-label="Previous utility">&#8249;</button>
+              <span class="swipe-count" id="utilityCount">1 of 18</span>
+              <button type="button" data-target="utilityTrack" data-dir="1" aria-label="Next utility">&#8250;</button>
+            </div>
+          </div>
+
           <div class="util-group-head">
             <h3>The ones that add — on your creature</h3>
             <p>Put one of these on one of your own creatures. For one round, its numbers go up.</p>
@@ -879,21 +893,21 @@
           <div class="sec-head">
             <p class="cond">Roadmap</p>
             <h2>What's next</h2>
-            <p>Big updates are coming — huge ones. Elarvis launched with the full fight in place, and a lot of good stuff is on the way. Here's what's next, with the dates locked in.</p>
+            <p>Some of it is here now, and more is on the way. Here's what's in the game and what's next, with the dates locked in.</p>
           </div>
           <div class="roadmap">
             <article class="road-item">
               <span class="tick" aria-hidden="true">1</span>
               <div>
                 <h3>Ranked mode</h3>
-                <p>Ranks, seasons, and a real leaderboard to climb. Online wins already pay gems — ranked gives them a ladder.</p>
+                <p>Ranked mode is in the game now. Ranks, seasons, and its own leaderboard to climb. Online wins already pay gems — ranked gives them a ladder.</p>
               </div>
             </article>
             <article class="road-item">
               <span class="tick" aria-hidden="true">2</span>
               <div>
-                <h3>More ways to play</h3>
-                <p>Draft mode, a solo campaign, and live events. Tournaments are coming — Fridays at 6 PM Eastern, 12-player brackets, with trophy cards for first, second, and third place.</p>
+                <h3>Campaign is here now</h3>
+                <p>Chapter 1 follows the Shard-Born through five levels. Beat them all to earn a story card for your vault. Draft mode and live events are still on the way.</p>
               </div>
             </article>
             <article class="road-item">
@@ -925,6 +939,21 @@
               </div>
             </article>
           </div>
+
+          <div class="gallery" id="trophyGallery">
+            <div class="gallery-head">
+              <h3>Tournament trophies</h3>
+              <p>Twenty trophy cards from all four seasons — masters and first, second, and third place. Win one and it goes on the wall in your trophy room.</p>
+            </div>
+            <div class="swipe-track" id="trophyTrack" tabindex="0" aria-label="Tournament trophies"></div>
+            <div class="swipe-nav">
+              <button type="button" data-target="trophyTrack" data-dir="-1" aria-label="Previous trophy">&#8249;</button>
+              <span class="swipe-count" id="trophyCount">1 of 20</span>
+              <button type="button" data-target="trophyTrack" data-dir="1" aria-label="Next trophy">&#8250;</button>
+            </div>
+            <p style="color:var(--muted); margin-top:1rem; max-width:44rem;">These are just a sample — there are hundreds more trophy designs to win in the game.</p>
+          </div>
+
           <p style="color:var(--muted); margin-top:1.4rem; max-width:44rem;">One honest note: Elarvis is a small studio game, and online matchmaking gets faster as more players join. The computer is always there in the meantime, and practice always pays a little.</p>
         </div>
       </section>
@@ -1122,6 +1151,85 @@
           track.appendChild(slide);
         });
 
+
+        var UTILITIES = [["0201", "Warbrand Level 1", "Common", "Put this on one of your creatures. For one round, that creature gets attack +6, defense +1, and health +12. It goes through the chain, just like the other cards."], ["0202", "Warbrand Level 2", "Epic", "Put this on one of your creatures. For one round, that creature gets attack +7, defense +3, and health +20. It goes through the chain, just like the other cards."], ["0203", "Warbrand Level 3", "Legendary", "Put this on one of your creatures. For one round, that creature gets attack +11, defense +2, and health +40. It goes through the chain, just like the other cards."], ["0204", "Stoneplate Level 1", "Common", "Put this on one of your creatures. For one round, that creature gets attack +4, defense +2, and health +12. It goes through the chain, just like the other cards."], ["0205", "Stoneplate Level 2", "Epic", "Put this on one of your creatures. For one round, that creature gets attack +5, defense +4, and health +22. It goes through the chain, just like the other cards."], ["0206", "Stoneplate Level 3", "Legendary", "Put this on one of your creatures. For one round, that creature gets attack +7, defense +3, and health +44. It goes through the chain, just like the other cards."], ["0207", "Lifeseal Level 1", "Common", "Put this on one of your creatures. For one round, that creature gets attack +4, defense +1, and health +18. It goes through the chain, just like the other cards."], ["0208", "Lifeseal Level 2", "Epic", "Put this on one of your creatures. For one round, that creature gets attack +5, defense +3, and health +30. It goes through the chain, just like the other cards."], ["0209", "Lifeseal Level 3", "Legendary", "Put this on one of your creatures. For one round, that creature gets attack +8, defense +2, and health +54. It goes through the chain, just like the other cards."], ["0210", "Warbreak Level 1", "Common", "Put this on the enemy creature across the lane. For one round, that creature gets attack -6, defense -1, and health -12. No stat can drop below 1, and this cannot kill a creature - its health stops at 1. It goes through the chain, just like the other cards."], ["0211", "Warbreak Level 2", "Epic", "Put this on the enemy creature across the lane. For one round, that creature gets attack -7, defense -3, and health -20. No stat can drop below 1, and this cannot kill a creature - its health stops at 1. It goes through the chain, just like the other cards."], ["0212", "Warbreak Level 3", "Legendary", "Put this on the enemy creature across the lane. For one round, that creature gets attack -11, defense -2, and health -40. No stat can drop below 1, and this cannot kill a creature - its health stops at 1. It goes through the chain, just like the other cards."], ["0213", "Stonebreak Level 1", "Common", "Put this on the enemy creature across the lane. For one round, that creature gets attack -4, defense -2, and health -12. No stat can drop below 1, and this cannot kill a creature - its health stops at 1. It goes through the chain, just like the other cards."], ["0214", "Stonebreak Level 2", "Epic", "Put this on the enemy creature across the lane. For one round, that creature gets attack -5, defense -4, and health -22. No stat can drop below 1, and this cannot kill a creature - its health stops at 1. It goes through the chain, just like the other cards."], ["0215", "Stonebreak Level 3", "Legendary", "Put this on the enemy creature across the lane. For one round, that creature gets attack -7, defense -3, and health -44. No stat can drop below 1, and this cannot kill a creature - its health stops at 1. It goes through the chain, just like the other cards."], ["0216", "Lifebreak Level 1", "Common", "Put this on the enemy creature across the lane. For one round, that creature gets attack -4, defense -1, and health -18. No stat can drop below 1, and this cannot kill a creature - its health stops at 1. It goes through the chain, just like the other cards."], ["0217", "Lifebreak Level 2", "Epic", "Put this on the enemy creature across the lane. For one round, that creature gets attack -5, defense -3, and health -30. No stat can drop below 1, and this cannot kill a creature - its health stops at 1. It goes through the chain, just like the other cards."], ["0218", "Lifebreak Level 3", "Legendary", "Put this on the enemy creature across the lane. For one round, that creature gets attack -8, defense -2, and health -54. No stat can drop below 1, and this cannot kill a creature - its health stops at 1. It goes through the chain, just like the other cards."]];
+
+        // Build the 18 utility slides.
+        var utilTrack = document.getElementById('utilityTrack');
+        UTILITIES.forEach(function (u, i) {
+          var serial = u[0], name = u[1], rarity = u[2], ability = u[3];
+          var slide = document.createElement('div');
+          slide.className = 'swipe-slide creature-card';
+          var frame = document.createElement('div');
+          frame.className = 'holo-card';
+          var img = document.createElement('img');
+          img.src = 'images/utilities/' + serial + '.jpg';
+          img.alt = 'Card art of ' + name + ', utility card';
+          img.loading = i < 3 ? 'eager' : 'lazy';
+          img.decoding = 'async';
+          var holo = document.createElement('div');
+          holo.className = 'holo';
+          holo.setAttribute('aria-hidden', 'true');
+          frame.appendChild(img);
+          frame.appendChild(holo);
+          var info = document.createElement('div');
+          info.className = 'creature-info';
+          var nm = document.createElement('div');
+          nm.className = 'c-name';
+          nm.textContent = '#' + serial + ' ' + name;
+          var meta = document.createElement('div');
+          meta.className = 'c-meta';
+          meta.textContent = 'Utility \u00b7 ' + rarity;
+          var ab = document.createElement('div');
+          ab.className = 'c-ability';
+          ab.textContent = ability;
+          info.appendChild(nm);
+          info.appendChild(meta);
+          info.appendChild(ab);
+          slide.appendChild(frame);
+          slide.appendChild(info);
+          utilTrack.appendChild(slide);
+        });
+
+        var TROPHIES = [["master_trophy_01.jpg", "Master Trophy \u2014 20 first-place wins", "Awarded once, after winning first place 20 times."], ["winter_aurora-ice-lake_1.jpg", "Winter \u00b7 First Place \u2014 Aurora Ice Lake", "Awarded for first place in a Winter tournament bracket."], ["winter_frozen-lighthouse_1.jpg", "Winter \u00b7 First Place \u2014 Frozen Lighthouse", "Awarded for first place in a Winter tournament bracket."], ["winter_crystal-cave_2.jpg", "Winter \u00b7 Second Place \u2014 Crystal Cave", "Awarded for second place in a Winter tournament bracket."], ["winter_frozen-harbor_3.jpg", "Winter \u00b7 Third Place \u2014 Frozen Harbor", "Awarded for third place in a Winter tournament bracket."], ["master_trophy_02.jpg", "Master Trophy \u2014 20 first-place wins", "Awarded once, after winning first place 20 times."], ["spring_cherry-blossom-grove_1.jpg", "Spring \u00b7 First Place \u2014 Cherry Blossom Grove", "Awarded for first place in a Spring tournament bracket."], ["spring_blossom-storm_1.jpg", "Spring \u00b7 First Place \u2014 Blossom Storm", "Awarded for first place in a Spring tournament bracket."], ["spring_bluebell-wood_2.jpg", "Spring \u00b7 Second Place \u2014 Bluebell Wood", "Awarded for second place in a Spring tournament bracket."], ["spring_clover-field_3.jpg", "Spring \u00b7 Third Place \u2014 Clover Field", "Awarded for third place in a Spring tournament bracket."], ["summer_beach-bonfire_1.jpg", "Summer \u00b7 First Place \u2014 Beach Bonfire", "Awarded for first place in a Summer tournament bracket."], ["summer_beach-sunset_1.jpg", "Summer \u00b7 First Place \u2014 Beach Sunset", "Awarded for first place in a Summer tournament bracket."], ["summer_coral-reef-shore_1.jpg", "Summer \u00b7 First Place \u2014 Coral Reef Shore", "Awarded for first place in a Summer tournament bracket."], ["summer_desert-oasis_2.jpg", "Summer \u00b7 Second Place \u2014 Desert Oasis", "Awarded for second place in a Summer tournament bracket."], ["summer_firefly-field_3.jpg", "Summer \u00b7 Third Place \u2014 Firefly Field", "Awarded for third place in a Summer tournament bracket."], ["master_trophy_04.jpg", "Master Trophy \u2014 20 first-place wins", "Awarded once, after winning first place 20 times."], ["fall_acorn-grove_1.jpg", "Fall \u00b7 First Place \u2014 Acorn Grove", "Awarded for first place in a Fall tournament bracket."], ["fall_amber-sunset-field_1.jpg", "Fall \u00b7 First Place \u2014 Amber Sunset Field", "Awarded for first place in a Fall tournament bracket."], ["fall_autumn-market_2.jpg", "Fall \u00b7 Second Place \u2014 Autumn Market", "Awarded for second place in a Fall tournament bracket."], ["fall_autumn-river_3.jpg", "Fall \u00b7 Third Place \u2014 Autumn River", "Awarded for third place in a Fall tournament bracket."]];
+
+        // Build the 20 trophy slides.
+        var trophyTrack = document.getElementById('trophyTrack');
+        TROPHIES.forEach(function (t, i) {
+          var file = t[0], name = t[1], ability = t[2];
+          var slide = document.createElement('div');
+          slide.className = 'swipe-slide creature-card';
+          var frame = document.createElement('div');
+          frame.className = 'holo-card';
+          var img = document.createElement('img');
+          img.src = 'images/trophies/' + file;
+          img.alt = name + ' tournament trophy';
+          img.loading = i < 3 ? 'eager' : 'lazy';
+          img.decoding = 'async';
+          var holo = document.createElement('div');
+          holo.className = 'holo';
+          holo.setAttribute('aria-hidden', 'true');
+          frame.appendChild(img);
+          frame.appendChild(holo);
+          var info = document.createElement('div');
+          info.className = 'creature-info';
+          var nm = document.createElement('div');
+          nm.className = 'c-name';
+          nm.textContent = name;
+          var meta = document.createElement('div');
+          meta.className = 'c-meta';
+          meta.textContent = 'Tournament Trophy';
+          var ab = document.createElement('div');
+          ab.className = 'c-ability';
+          ab.textContent = ability;
+          info.appendChild(nm);
+          info.appendChild(meta);
+          info.appendChild(ab);
+          slide.appendChild(frame);
+          slide.appendChild(info);
+          trophyTrack.appendChild(slide);
+        });
+
         // Swipe wiring: arrows, counter, keyboard, faction jump.
         function slideWidth(t) {
           var s = t.querySelector('.swipe-slide');
@@ -1153,6 +1261,8 @@
         }
         wire('gameTrack', 'gameCount', 8);
         wire('creatureTrack', 'creatureCount', 120);
+        wire('utilityTrack', 'utilityCount', 18);
+        wire('trophyTrack', 'trophyCount', 20);
         document.querySelectorAll('.swipe-nav button').forEach(function (btn) {
           btn.addEventListener('click', function () {
             var t = document.getElementById(btn.getAttribute('data-target'));
